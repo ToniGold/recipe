@@ -65,3 +65,5 @@ Die Linsen sollen würzig und leicht säuerlich schmecken.
 - Ein kleines Stück Butter macht die Linsen runder.
 - 1 TL Senf sorgt für mehr Tiefe.
 - Angebratene Spätzle geben mehr Geschmack.
+
+Source: ChatGPT Recipe
