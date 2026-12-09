@@ -10,6 +10,7 @@ Overview of all recipes in this repository:
 
 - [Banoffee Pie](dessert/banoffee_pie.md)
 - [Muffin-Grundrezept (12 Muffins)](dessert/muffin_grundrezept.md)
+- [New York Cheesecake (Ø 24 cm)](dessert/new_york_cheesecake.md)
 - [Zimtschnecken (10 Stücke)](dessert/zimtschnecken.md)
 
 ## Deutsch
