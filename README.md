@@ -2,6 +2,10 @@
 
 Overview of all recipes in this repository:
 
+## American
+
+- [Mac and Cheese](american/mac_and_cheese.md)
+
 ## Custom
 
 - [Knoblauch-Butter-Shrimp Pasta (4 Portionen)](custom/knoblauch_butter_shrimp_pasta.md)

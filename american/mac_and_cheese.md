@@ -4,11 +4,26 @@
 
 ## Zutaten
 
-* **Nudeln & Käse:** 500 g Makkaroni/Hörnchennudeln, 100 g Parmesan (frisch gerieben), 200 g Cheddar (frisch gerieben), 200 g Emmentaler (frisch gerieben)
+* **Nudeln & Käse:** 
+  * 500 g Makkaroni/Hörnchennudeln 
+  * 100 g Parmesan (frisch gerieben) 
+  * 200 g Cheddar (frisch gerieben) 
+  * 200 g Emmentaler (frisch gerieben)
 
-* **Sauce:** 60 g Butter, 40 g Mehl, 1 EL Senfpulver, 1 TL geräuchertes Paprikapulver, 1 TL 9-Pfeffer-Symphonie, 1 TL Meersalz, 400 ml Milch (3,5 % Fett), 200 ml Sahne, 1 EL Worcestershire Sauce (z. B. Lea & Perrins)
+* **Sauce:** 60 g Butter   
+  * 40 g Mehl
+  * 1 EL Senfpulver
+  * 1 TL geräuchertes Paprikapulver
+  * 1 TL 9-Pfeffer-Symphonie
+  * 1 TL Meersalz
+  * 400 ml Milch (3,5 % Fett)
+  * 200 ml Sahne
+  * 1 EL Worcestershire Sauce
 
-* **Topping:** 50 g Paniermehl (besser Panko), 30 g Butter, 1 Knoblauchzehe
+* **Topping:** 
+  * 50 g Paniermehl (besser Panko)
+  * 30 g Butter
+  * 1 Knoblauchzehe
 
 ## Zubereitung
 
