@@ -1,6 +1,7 @@
-Formatiere das folgende Rezept exakt nach der vorgegebenen Markdown-Struktur auf Deutsch.
+Formatiere das folgende Rezept exakt nach der vorgegebenen Markdown-Struktur auf Deutsch und gib das Ergebnis als `.md`-Datei zum Download aus.
 
 Struktur & Regeln:
+- Gib das fertige Rezept als eigenständige `.md`-Datei zum Download aus (mit passendem Dateinamen in `snake_case.md`).
 - Nutze genau diese Abschnitte und Reihenfolge:
   1. `# Rezepttitel`
   2. Meta-Zeile: `**Portionen:** ... | **Backzeit:** ... |` (oder passende Kennzahlen wie Formgröße/Dauer)
