@@ -1,69 +1,30 @@
 # Linsen mit Spätzle
 
-## Zutaten (2–3 Portionen)
+**Portionen:** 2–3 | **Kochzeit:** Ca. 25–35 Min. |
 
-### Linsen
+## Zutaten
 
-- 250 g braune Tellerlinsen oder Berglinsen
-- 1 kleine Zwiebel
-- 1–2 Karotten
-- 1–2 EL Öl
-- 1 EL Tomatenmark
-- 500–600 ml Gemüsebrühe
-- 1–2 Lorbeerblätter (optional)
-- 1 TL Weißwein- oder Apfelessig
-- Salz
-- Pfeffer
-- Optional:
-  - etwas Zucker
-  - Schuss Balsamico
-
----
+- **Linsen:**
+  - 250 g braune Tellerlinsen oder Berglinsen
+  - 1 kleine Zwiebel, fein gewürfelt
+  - 1–2 Karotten, fein gewürfelt
+  - 1–2 EL Öl
+  - 1 EL Tomatenmark
+  - 500–600 ml Gemüsebrühe
+  - 1–2 Lorbeerblätter (optional)
+  - 1 TL Weißwein- oder Apfelessig
+  - Salz, Pfeffer
+  - Optional: ½ TL Zucker, Schuss Balsamico
 
 ## Zubereitung
 
-### 1. Linsen vorbereiten
-
-1. Linsen abspülen.
-2. Zwiebel und Karotten fein würfeln.
-3. Öl im Topf erhitzen.
-4. Zwiebeln glasig anschwitzen.
-5. Karotten zugeben.
-6. Tomatenmark 1 Minute mitrösten.
-
----
-
-### 2. Linsen kochen
-
-1. Linsen zugeben.
-2. Mit Gemüsebrühe auffüllen.
-3. Lorbeerblätter zugeben.
-4. 25–35 Minuten köcheln lassen.
-5. Bei Bedarf Brühe nachgießen.
-
----
-
-### 3. Abschmecken
-
-Zum Schluss würzen mit:
-
-- Salz
-- Pfeffer
-- 1 TL Essig
-
-Optional:
-
-- ½ TL Zucker
-- Schuss Balsamico
-
-Die Linsen sollen würzig und leicht säuerlich schmecken.
-
----
+1. **Vorbereiten:** Linsen abspülen, Zwiebel und Karotten fein würfeln. Öl im Topf erhitzen, Zwiebel glasig anschwitzen, Karotten zugeben und Tomatenmark 1 Min. mitrösten.
+2. **Kochen:** Linsen, Lorbeerblätter und Gemüsebrühe zugeben, 25–35 Min. köcheln lassen und bei Bedarf Brühe nachgießen.
+3. **Abschmecken:** Mit Salz, Pfeffer und 1 TL Essig (optional ½ TL Zucker oder Schuss Balsamico) würzig und leicht säuerlich abschmecken; mit Spätzle servieren.
 
 ## Tipps
 
-- Ein kleines Stück Butter macht die Linsen runder.
-- 1 TL Senf sorgt für mehr Tiefe.
-- Angebratene Spätzle geben mehr Geschmack.
+- **Mehr Tiefe:** 1 TL Senf einrühren oder ein kleines Stück Butter für mehr Cremigkeit/Glanz zugeben.
+- **Spätzle:** Angebratene Spätzle bringen deutlich mehr Aroma als nur gewärmte.
 
-Source: ChatGPT Recipe
+**Quelle:** Eigene Notiz / ChatGPT
