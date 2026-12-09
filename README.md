@@ -29,6 +29,7 @@ Overview of all recipes in this repository:
 
 - [Paneer Curry (Dhaba Style)](indian/paneer_curry_dhaba_style.md)
 - [Sri Lankisches Hähnchen-Curry](indian/sri_lankisches_haehnchen_curry.md)
+- [urls](indian/urls.md)
 
 ## Italia
 
