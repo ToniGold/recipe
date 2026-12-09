@@ -6,6 +6,10 @@ Overview of all recipes in this repository:
 
 - [Mac and Cheese](american/mac_and_cheese.md)
 
+## Chinese
+
+*No recipes yet.*
+
 ## Custom
 
 - [Knoblauch-Butter-Shrimp Pasta (4 Portionen)](custom/knoblauch_butter_shrimp_pasta.md)
@@ -21,11 +25,24 @@ Overview of all recipes in this repository:
 
 - [Linsen mit Spätzle](deutsch/braune_linsen.md)
 
+## Indian
+
+- [Paneer Curry (Dhaba Style)](indian/paneer_curry_dhaba_style.md)
+- [Sri Lankisches Hähnchen-Curry](indian/sri_lankisches_haehnchen_curry.md)
+
 ## Italia
 
 - [Fleischbällchen in Tomatensoße (nach Gordon Ramsay) (ca. 20 Stück)](italia/gordon_ramsay_meatballs_in_tomatosauce.md)
 
 ## Japan
+
+*No recipes yet.*
+
+## Mexicano
+
+*No recipes yet.*
+
+## Nippon
 
 *No recipes yet.*
 
