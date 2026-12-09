@@ -6,10 +6,10 @@
   * 65 g Zucker (bei Graham Crackers: 50 g)
   * 85 g ungesalzene Butter, geschmolzen
 * **Füllung:**
-  * ca. 375–400 g Dulce de Leche (1 Dose gezuckerte Kondensmilch à 397 g, siehe Tipp)
+  * 1 Dose karamelisierte gezuckerte Kondensmilch à 397 g
   * 2 große Bananen, in Scheiben geschnitten
 * **Sahne-Topping:**
-  * 480 ml kalte Schlagsahne
+  * 400 ml kalte Schlagsahne
   * 30 g Puderzucker (oder feiner Zucker)
   * 1 TL Vanilleextrakt
   * *Optional:* Schokoraspel, gehackte Nüsse oder Karamellstückchen
