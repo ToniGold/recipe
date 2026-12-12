@@ -52,6 +52,7 @@ Overview of all recipes in this repository:
 
 ## Mexicano
 
+- [Maistortillas](mexicano/maistortillas.md)
 - [Klassisches Pico de Gallo](mexicano/pico_de_gallo.md)
 - [Salsa Roja](mexicano/salsa_roja.md)
 - [Salsa Verde](mexicano/salsa_verde.md)
