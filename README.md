@@ -59,7 +59,3 @@ Overview of all recipes in this repository:
 - [Schnell eingelegte Jalapeños](mexicano/schnell_eingelegte_jalapenos.md)
 - [Tacos al Pastor](mexicano/tacos_al_pastor.md)
 
-## Nippon
-
-*No recipes yet.*
-

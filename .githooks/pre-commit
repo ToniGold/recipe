@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -e
+
+if git diff --cached --name-only | grep -qv '^README\.md$'; then
+  ./zz_scripts/update_readme.sh
+  git add README.md
+fi
