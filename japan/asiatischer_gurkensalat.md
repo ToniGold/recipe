@@ -10,7 +10,7 @@
   - 1 EL Sojasauce
   - 1 EL Sesamöl
   - 1 EL weißer Balsamico-Essig (alternativ: Reiswein- oder Weißweinessig)
-  - 1 cm Ingwer
+  - 1 cm Ingwer (Optional)
   - 1 Knoblauchzehe
 
 ## Zubereitung
@@ -26,6 +26,6 @@
 
 ## Tipps
 - **Ziehzeit:** Je länger der Salat durchzieht, desto intensiver wird der Geschmack – ideal als frühe Vorbereitung für Grillabende.
-- **Skalierung:** Das Rezept lässt sich einfach vervielfachen (pro zusätzlicher Gurke jeweils 1 EL mehr von Zucker, Sojasauce, Sesamöl, Essig und Sesam verwenden).
+- **Ingwer:** Ich lasse ihn weg.
 
 **Quelle:** [Die Zwergenprinzessin](https://www.zwergenprinzessin.com/2020/05/asiatischer-gurkensalat-rezept/)

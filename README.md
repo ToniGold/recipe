@@ -17,6 +17,7 @@ Overview of all recipes in this repository:
 - [Bierteig](custom/bierteig.md)
 - [Karamellisierte Karotten](custom/karamellisierte_karotten.md)
 - [Knoblauch-Butter-Shrimp Pasta (4 Portionen)](custom/knoblauch_butter_shrimp_pasta.md)
+- [Pulled Kräuterseitlinge (BBQ-Style)](custom/pulled-kraeuterseitlinge-bbq-style.md)
 
 ## Dessert
 
